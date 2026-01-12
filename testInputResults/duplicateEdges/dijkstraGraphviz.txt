@@ -1,0 +1,8 @@
+graph G {
+  node [shape=circle];
+  0 -- 1 [label="5"];
+  0 -- 1 [label="2"];
+  1;
+  0 [style=filled, fillcolor=red];
+  1 [style=filled, fillcolor=red];
+}

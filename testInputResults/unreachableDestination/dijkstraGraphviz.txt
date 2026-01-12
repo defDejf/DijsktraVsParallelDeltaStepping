@@ -1,0 +1,5 @@
+graph G {
+  node [shape=circle];
+  0;
+  1;
+}
