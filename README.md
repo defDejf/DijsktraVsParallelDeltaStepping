@@ -1,8 +1,4 @@
-# Dijkstra's algorithm VS Parallel delta-stepping
-
-Documentation describes project in commit 76e039067e0eef7cfc61feae52a6fb200e8feb7d.
-
-[Link to gitlab repository.](https://gitlab.fel.cvut.cz/skopadav/b251pcc_shortest_path)
+# Dijkstra's algorithm VS Parallel 
 
 ## Algorithm description
 
@@ -472,7 +468,7 @@ I decided to leave it in the project as an example.
 6. [delta-stepping - Github](https://github.com/tanshoo/delta-stepping/tree/main)
    - This is hybridization with Bellman-Ford and on a way more advanced level than I am able to code.<br>Went through readme and core to try and understand the overall structure and design.
 7. [Δ-stepping: a parallelizable shortest path algorithm - PDF presentation](https://jshun.csail.mit.edu/6506-f25/lectures/lecture12-1.pdf)
-8. [∆-stepping: a parallelizable shortest path algorithm - Full article](https://pdf.sciencedirectassets.com/272497/1-s2.0-S0196677400X0079X/1-s2.0-S0196677403000762/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEMv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJGMEQCIE%2BAYG31ZGm%2Fuqqlg4jjythcaastpEic9u%2BeBiuGahFJAiARBL%2F%2B3pwmbe5Q4jDJ8OwDcYnzyi4LqxOKslpK3dqeDiq8BQiT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAUaDDA1OTAwMzU0Njg2NSIMpQhgval4lk9ioyQ3KpAFpb7IoCz7dIueN6lgdWRvx2d6MRU5sXQQ2EcPx8fr3QUo6IulYvqgvz6fiJSTaAvAbCPBLf%2FAm9UuzFsrHzLeiKP27qMp3Wwwx4JS4LGwzS7Mc9IbyiCiaaaHB8sTKF%2BD1PszqfMpSC%2FxvD%2FzUibqRngJ%2BijVP2KU28KRtJfS3T2svjxnI%2FpuwEf0Nx4HEtJzVwgobibmy%2Fp5IfQrnkA8wKStwFVZfxVwt57nGkDkpq8ny%2FXDqkX8%2FYmFpX4%2FALv1TGSki8zlbuPA5W3aVPztme5hV57S0lDLhTqCbYJshNaTmXt5MeKgyKbRvKDR9G6MoPKvhMI1ZUZXAd3qEWO0oT5u78H1B%2FmkB9WhGdHBBQG%2FsSVgX9SEXlcHxJct11sTI7p3I6EZDuHE4fgSpTMBYll1xIBYidb3DpGa%2FJMjRAJABBvF1vWoQrjDr7cuSxpmEFJDeFQ7ifjUcKB4hOtJzCkrjhmV9I3RwZsa5vF3bVR77R%2FUX4zHENNfLAwBSmME%2B7xQp%2BrG%2FXqOHAtrBWO99bIWGYDsqHl%2Fv8tMBJw37T%2B%2BT%2B3lldiRn%2FbNRLhnviZJwSv%2FYuvZY0WkD7L70ed7z9gm3UaJjhx988Bj%2F1q%2BBzToAgAyUeyOhUGE7MhnbMDUcPk5ZcExcoG4i69YL30%2BZdRSSfeZICyXi5Zu3rIiYxs41hY%2Fls0GKJTyh9erCAd5E0n4X9RAB%2F0bPEThMdsjRQmsz0CiUx%2BNGHnTkQe8pIsPlxtCZ1z7OIn1zS2YyTE5D4yvbOGnQ%2B7ugYFOsPXsK7mnw57ChcHCNaAOfv1ORCKT97h%2FWA9K3Z%2Fo%2B8OI4f5WGqThfTRKNMrDWenC%2FLDICYLVlSbrEOFsvO1tmBYT8tow5Oj%2FygY6sgGB3cbPy%2FHTdN%2FhZn2iDOYk%2FPngB18elOIFzc9NWU1psw2UV96e%2BZrYUQ%2BqYI8SVDWL2Wco4%2FBg6dprxQw5fl9G4MLrEcfKWM9zE0JB5ExtXYGX%2FTsQCRMVDRTpUryW5aiiM5vsZ5pCpgjDSejqtchTvIxS0Yb68uR%2FKPjxMKStzlBs9Cu9KCAd07LmPryLIcoFPrD8QPEc2SqqyxLa4006JDEGSQ1IN0ndafmTRZ0I2oLW&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20260108T192110Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYTLSTVWGD%2F20260108%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=e856c311798bf8ee8982cbf112b55419fdb862991f0fa070971351d78f8519ee&hash=ce9b9fdf5a99b1b41515fc055f9c5d78687357c601dd5853796b25ab93077b7d&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0196677403000762&tid=spdf-48949cf5-67ea-4a4e-aac4-2911c6274607&sid=8fd9db513a795242221abe575d80161653e6gxrqb&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=191a5a01020355005655&rr=9bae0e71e8fff99a&cc=cz)
+8. [∆-stepping: a parallelizable shortest path algorithm - Full article](https://www.sciencedirect.com/science/article/pii/S0196677403000762)
 
 ### Use of AI
 
@@ -482,6 +478,3 @@ and requirements to show both the running config and the iterations while compar
 - Best way of efficient graph representation was discussed - Chat-GPT ended up recommending to not have a Vertex class<br>
 and instead store just adjacency lists and have the vertex be represented by the index of the adjacency list.
 - A guide was requested from Chat-GPT to explain and show how to work with atomic values between threads.
-
-
-
